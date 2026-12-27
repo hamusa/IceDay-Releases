@@ -1,0 +1,8 @@
+3045022100bd33a5b4ccc32f97415e7a41485032278d7fad7c0e5db9359a3c0a361dcbeb6d02203dba769509bb24e09f0cf0e8c7eb552c044837a2ac3fc2526fbbeb6100c3c7f1
+GearLab/1 org.anglersseasons.gearlab
+1010
+0.1.0-lab
+41471239
+e1b9c0d3941284bff488cb3cdb1dc23bf907d1b80f8d759ac57b66eea0f5fad5
+도구 5종과 낚시 전시관 6개 방 81점
+터치 조작과 연구실 전용 업데이트
